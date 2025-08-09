@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox alignment="CENTER" prefHeight="400.0" prefWidth="600.0" spacing="20.0" xmlns="http://javafx.com/javafx/11.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.AdminDashboardController">
+   <children>
+      <Label text="Admin Dashboard">
+         <font>
+            <Font name="System Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label text="Welcome to Medical Appointment Booking System">
+         <font>
+            <Font size="14.0" />
+         </font>
+      </Label>
+      <GridPane hgap="20.0" vgap="15.0">
+         <children>
+            <Button fx:id="registerPatientBtn" onAction="#handleRegisterPatient" prefWidth="200.0" text="Register Patient" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+            <Button fx:id="registerDoctorBtn" onAction="#handleRegisterDoctor" prefWidth="200.0" text="Register Doctor" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+            <Button fx:id="bookAppointmentBtn" onAction="#handleBookAppointment" prefWidth="200.0" text="Book Appointment" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+            <Button fx:id="viewAppointmentsBtn" onAction="#handleViewAppointments" prefWidth="200.0" text="View Appointments" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+         </children>
+      </GridPane>
+      <Button fx:id="logoutBtn" onAction="#handleLogout" prefWidth="100.0" text="Logout" />
+   </children>
+   <padding>
+      <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+   </padding>
+</VBox>
